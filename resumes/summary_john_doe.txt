@@ -1,0 +1,34 @@
+# Resume Summary: John Doe
+
+## Contact
+- Email: john.doe@email.com
+- Phone: +1-555-0101
+- Location: San Francisco, CA
+
+## Profile
+Experienced software engineer with 5 years of experience specializing in Python and machine learning. Focused on building scalable AI systems and data pipelines.
+
+## Key Skills
+- **Languages/Frameworks:** Python, Django, FastAPI
+- **ML/AI:** TensorFlow, PyTorch, Machine Learning
+- **Databases:** SQL, PostgreSQL, MongoDB
+- **DevOps/Cloud:** Docker, Kubernetes, AWS
+
+## Experience Summary
+- **Current:** Senior Software Engineer at TechCorp (2021-Present)
+  - ML pipelines, REST APIs, team leadership
+- **Previous:** Software Engineer at StartupXYZ (2019-2021)
+  - Backend development, data analytics
+
+## Education
+- B.S. Computer Science, Stanford University (2019)
+
+## Certifications
+- AWS Certified Solutions Architect
+- Google Professional Data Engineer
+
+## Highlights
+- 5 years of professional experience
+- ML pipeline processing 1M records/day
+- APIs serving 500k requests/day
+- Leadership experience (team of 4)

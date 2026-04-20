@@ -1,0 +1,33 @@
+Name: Amit Kumar
+Email: amit.kumar@email.com
+Phone: +91-76543-21098
+Location: Delhi, India
+
+SUMMARY
+Backend engineer with 7 years of experience in Java and microservices architecture.
+Strong expertise in system design and high performance applications.
+
+SKILLS
+- Java, Spring Boot, Hibernate
+- Microservices, REST APIs, gRPC
+- Python, Go
+- Kafka, RabbitMQ, Redis
+- MySQL, PostgreSQL, Cassandra
+
+EXPERIENCE
+Principal Backend Engineer — E-Commerce Giant (2020-Present)
+- Architected microservices platform handling 10M transactions daily
+- Led migration from monolith to microservices reducing latency by 40%
+- Mentored team of 8 junior engineers
+
+Senior Backend Engineer — Banking Corp (2017-2020)
+- Built core banking APIs using Java Spring Boot
+- Implemented real time payment processing system using Kafka
+- Designed database schema for high volume transaction systems
+
+EDUCATION
+B.Tech Computer Science — Delhi University (2017)
+
+CERTIFICATIONS
+- Oracle Certified Java Professional
+- AWS Certified Developer

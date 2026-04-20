@@ -1,0 +1,31 @@
+Name: John Doe
+Email: john.doe@email.com
+Phone: +1-555-0101
+Location: San Francisco, CA
+
+SUMMARY
+Experienced software engineer with 5 years of experience in Python and machine learning.
+Passionate about building scalable AI systems and data pipelines.
+
+SKILLS
+- Python, Django, FastAPI
+- Machine Learning, TensorFlow, PyTorch
+- SQL, PostgreSQL, MongoDB
+- Docker, Kubernetes, AWS
+
+EXPERIENCE
+Senior Software Engineer — TechCorp (2021-Present)
+- Built ML pipeline processing 1M records daily using Python and Apache Spark
+- Developed REST APIs using FastAPI serving 500k requests/day
+- Led team of 4 engineers on AI recommendation engine
+
+Software Engineer — StartupXYZ (2019-2021)
+- Developed backend services in Python/Django
+- Implemented data analytics dashboard using React and D3.js
+
+EDUCATION
+B.S. Computer Science — Stanford University (2019)
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Google Professional Data Engineer

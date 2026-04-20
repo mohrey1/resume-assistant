@@ -1,0 +1,32 @@
+Name: Priya Patel
+Email: priya.patel@email.com
+Phone: +91-87654-32109
+Location: Mumbai, India
+
+SUMMARY
+Data scientist with 3 years of experience in machine learning and statistical analysis.
+Proficient in Python, R and big data technologies.
+
+SKILLS
+- Python, R, SQL
+- Machine Learning, Scikit-learn, XGBoost
+- Data Visualization, Tableau, Power BI
+- Spark, Hadoop, Hive
+
+EXPERIENCE
+Data Scientist — FinTech Solutions (2023-Present)
+- Built fraud detection model using Python and XGBoost with 94% accuracy
+- Developed customer churn prediction pipeline saving $2M annually
+- Created interactive dashboards in Tableau for business stakeholders
+
+Junior Data Analyst — Analytics Co (2021-2023)
+- Performed statistical analysis on customer behavior data using R
+- Built automated reporting system using Python scripts
+
+EDUCATION
+M.S. Data Science — IIT Bombay (2021)
+B.S. Statistics — Mumbai University (2019)
+
+CERTIFICATIONS
+- Google Professional Data Analyst
+- Tableau Desktop Specialist

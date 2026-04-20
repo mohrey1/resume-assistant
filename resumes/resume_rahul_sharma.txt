@@ -1,0 +1,31 @@
+Name: Rahul Sharma
+Email: rahul.sharma@email.com
+Phone: +91-98765-43210
+Location: Bangalore, India
+
+SUMMARY
+DevOps engineer with 6 years of experience in cloud infrastructure and CI/CD pipelines.
+Expert in AWS, GCP and containerization technologies.
+
+SKILLS
+- AWS, GCP, Azure
+- Docker, Kubernetes, Terraform
+- Python, Bash, Go
+- Jenkins, GitHub Actions, ArgoCD
+
+EXPERIENCE
+Senior DevOps Engineer — Infosys (2021-Present)
+- Managed cloud infrastructure for 50+ microservices on AWS
+- Reduced deployment time by 60% using automated CI/CD pipelines
+- Implemented Kubernetes cluster serving 2M daily users
+
+DevOps Engineer — Wipro (2018-2021)
+- Built Docker containerization strategy for legacy applications
+- Automated infrastructure provisioning using Terraform and Python
+
+EDUCATION
+B.Tech Computer Science — IIT Bangalore (2018)
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer
+- Certified Kubernetes Administrator
